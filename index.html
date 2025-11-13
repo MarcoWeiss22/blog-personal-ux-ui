@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Marco Weiss - Frontend & UX</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Montserrat:wght@500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/5b6d3fcb41.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav">
+            <h1 class="logo">&lt; Marco Weiss /&gt;</h1>
+            <nav>
+                <a href="#hero">Inicio</a>
+                <a href="#about">Perfil</a>
+                <a href="#projects">Proyectos</a>
+                <a href="#blog">Artículos</a>
+                <a href="#contact">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="container hero-content">
+            <h2>Diseño y Código, soy <span class="accent">Marco Weiss</span></h2>
+            <p class="motivador">Desarrollador Frontend apasionado por crear interfaces intuitivas y experiencias de
+                usuario excepcionales.</p>
+            <a href="#projects" class="btn btn-hero">Explorar mis Proyectos</a>
+
+            <div class="scroll-down">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container about-layout">
+            <div class="about-text">
+                <h2>Mi Perfil</h2>
+                <p>Soy un Desarrollador Frontend con 3 años de experiencia, enfocado en React y el diseño centrado
+                    en el usuario (UX/UI). Mi objetivo es traducir diseños complejos en código limpio y funcional,
+                    asegurando la mejor performance y accesibilidad. Busco constantemente nuevas formas de optimizar
+                    flujos de trabajo y mejorar la interacción digital.</p>
+            </div>
+            <div class="about-img">
+                <img src="img/dev_profile.jpg" alt="Imagen de código y diseño UX">
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Mis Proyectos Recientes</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="img/e-commerce.jpg" alt="E-commerce con React">
+                    <div class="project-info">
+                        <h3>E-commerce Moderno (React)</h3>
+                        <p>Desarrollo completo de un E-commerce con gestión de estado avanzada y diseño adaptable.
+                            Enfocado en la velocidad de carga.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="img/ux.jpg" alt="Plataforma de Diseño UX">
+                    <div class="project-info">
+                        <h3>Herramienta de Colaboración UX</h3>
+                        <p>Implementación de una plataforma con drag-and-drop para prototipos y pruebas de usuario,
+                            usando Vue.js.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="img/contenidoestatico.jpg" alt="Blog Personal">
+                    <div class="project-info">
+                        <h3>Blog de Contenido Estático (Gatsby)</h3>
+                        <p>Creación de un blog de alto rendimiento utilizando Gatsby y GraphQL. Optimización SEO y
+                            accesibilidad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2>Artículos de Frontend & UX</h2>
+            <div class="blog-grid">
+
+                <article class="blog-card" id="post1">
+                    <h3>Optimizando la Performance en React</h3>
+                    <p>Consejos prácticos para usar "memo", "useCallback" y la virtualización de listas para evitar
+                        re-renders innecesarios.</p>
+                    <a href="#modal1" class="read-more">Leer artículo</a>
+                </article>
+
+                <div id="modal1" class="modal">
+                    <div class="modal-content">
+                        <a href="#" class="close">&times;</a>
+                        <h3>Optimizando la Performance en React</h3>
+                        <p>La performance es clave. Uno de los mayores errores en React es no saber cuándo usar las
+                            herramientas de optimización. Utilizar "React.memo" para componentes funcionales y
+                            "shouldComponentUpdate" en clases evita que se rendericen si sus props no cambiaron.
+                            Además, "useCallback" y "useMemo" son esenciales para prevenir que las funciones y
+                            valores se re-creen en cada render, mejorando significativamente la velocidad de las
+                            aplicaciones a gran escala.</p>
+                    </div>
+                </div>
+
+                <article class="blog-card" id="post2">
+                    <h3>Introducción a Atomic Design</h3>
+                    <p>Una metodología para construir sistemas de diseño escalables, pasando de átomos y moléculas a
+                        organismos y plantillas.</p>
+                    <a href="#modal2" class="read-more">Leer artículo</a>
+                </article>
+
+                <div id="modal2" class="modal">
+                    <div class="modal-content">
+                        <a href="#" class="close">&times;</a>
+                        <h3>Introducción a Atomic Design</h3>
+                        <p>Atomic Design, conceptualizado por Brad Frost, descompone la interfaz de usuario en cinco
+                            etapas: Átomos (etiquetas, botones), Moléculas (un grupo de átomos, ej. un
+                            formulario de búsqueda), Organismos (cabeceras, footers), Plantillas (estructura de
+                            la página) y Páginas (la instancia final de la interfaz). Esta metodología facilita la
+                            reutilización de componentes, la consistencia del diseño y la escalabilidad de cualquier
+                            proyecto web.</p>
+                    </div>
+                </div>
+
+                <article class="blog-card" id="post3">
+                    <h3>¿Por qué elegir el CSS-in-JS?</h3>
+                    <p>Una exploración de las ventajas de estilizar componentes con JavaScript, incluyendo el
+                        aislamiento de estilos y la theming avanzada.</p>
+                    <a href="#modal3" class="read-more">Leer artículo</a>
+                </article>
+
+                <div id="modal3" class="modal">
+                    <div class="modal-content">
+                        <a href="#" class="close">&times;</a>
+                        <h3>¿Por qué elegir el CSS-in-JS?</h3>
+                        <p>El CSS-in-JS, con librerías como Styled Components o Emotion, resuelve problemas
+                            comunes como el alcance global de CSS. Sus principales beneficios son el aislamiento de
+                            estilos (los estilos se aplican solo al componente), la eliminación de CSS no
+                            utilizado y la capacidad de usar lógica de JavaScript para manejar estilos dinámicos y la
+                            creación de temas complejos. Aunque tiene una curva de aprendizaje, es una práctica estándar
+                            en el desarrollo moderno de componentes.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="contact">
+        <div class="container contact-content">
+            <h2>Conectemos y Creemos Juntos</h2>
+            <p>Estoy abierto a colaboraciones, nuevos desafíos y oportunidades laborales.</p>
+            <div class="contact-links">
+                <a href="mailto:marcoweiss22@gmail.com" class="btn"><i class="fa-solid fa-envelope"></i> Email</a>
+                <a href="https://github.com/MarcoWeiss22" class="btn"><i class="fa-brands fa-github"></i> Github</a>
+                <a href="https://www.instagram.com/maarcoweiss/" class="btn"><i class="fa-brands fa-instagram"></i>
+                    Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Marco Weiss - Desarrollador Frontend & UX/UI. Todos los derechos reservados.</p>
+    </footer>
+</body>
+
+</html>
